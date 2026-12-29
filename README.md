@@ -1,5 +1,7 @@
 # Intelligent Document Assistant using RAG
 
+![Intelligent Document Assistant app](rag_app.png)
+
 An end-to-end Retrieval-Augmented Generation (RAG) application that extracts information from PDF documents and answers user questions with grounded page citations.
 
 The project combines open-source sentence embeddings, FAISS semantic search, LangGraph orchestration, Groq language-model inference, automated evaluation, and a Streamlit web interface.
