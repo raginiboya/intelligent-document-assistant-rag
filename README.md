@@ -80,7 +80,7 @@ Detailed architecture documentation is available in [`docs/architecture.md`](doc
 ## Project Structure
 
 ```text
-Intelligent_Document_Assistant_RAG/
+intelligent-document-assistant-rag/
 │
 ├── app.py
 ├── README.md
@@ -99,6 +99,7 @@ Intelligent_Document_Assistant_RAG/
 │   └── architecture.md
 │
 ├── notebooks/
+├── tests/
 │
 ├── reports/
 │   ├── chunk_size_comparison.csv
@@ -163,32 +164,35 @@ It provides enough context for financial tables and paragraphs while keeping ret
 
 ### 1. Clone the repository
 
-```powershell
+```bash
 git clone https://github.com/raginiboya/intelligent-document-assistant-rag.git
-cd Intelligent_Document_Assistant_RAG
+cd intelligent-document-assistant-rag
 ```
 
 ### 2. Create a virtual environment
 
-```powershell
+```bash
 python -m venv venv
 ```
 
-### 3. Allow activation for the current PowerShell session
+### 3. Activate the environment
+
+Windows PowerShell (allow activation for the current session first if needed):
 
 ```powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
-```
-
-### 4. Activate the environment
-
-```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
-### 5. Install dependencies
+macOS/Linux:
 
-```powershell
+```bash
+source venv/bin/activate
+```
+
+### 4. Install dependencies
+
+```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
@@ -305,6 +309,8 @@ The evaluation measures:
 - Average response time
 
 ### Evaluation Results
+
+These scores are based on a small evaluation set of **five representative questions**, so they should be read as a smoke test of the pipeline rather than a large-scale benchmark.
 
 | Metric | Score |
 |---|---:|
